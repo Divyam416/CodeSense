@@ -12,10 +12,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Darshan0403/ai-code-review/services/review-worker/db"
-	localgh "github.com/Darshan0403/ai-code-review/services/review-worker/github"
-	"github.com/Darshan0403/ai-code-review/services/review-worker/models"
-	"github.com/Darshan0403/ai-code-review/services/review-worker/parser"
+	"github.com/divyam416/CodeSense/services/review-worker/db"
+	localgh "github.com/divyam416/CodeSense/services/review-worker/github"
+	"github.com/divyam416/CodeSense/services/review-worker/models"
+	"github.com/divyam416/CodeSense/services/review-worker/parser"
 	"github.com/google/go-github/v62/github"
 	"github.com/redis/go-redis/v9"
 )
