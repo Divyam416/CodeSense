@@ -1,4 +1,4 @@
-module github.com/Darshan0403/ai-code-review/services/review-worker
+module github.com/divyam416/CodeSense/services/review-worker
 
 go 1.25.0
 
