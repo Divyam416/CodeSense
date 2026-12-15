@@ -9,7 +9,7 @@ def get_demo_vector(text: str):
     return [random.uniform(-0.1, 0.1) for _ in range(768)]
 
 def seed():
-    target_repo = "Darshan0403/ai-code-review" 
+    target_repo = "divyam416/CodeSense" 
     
     # 1. Wipe the old identical clones so they don't mess up our search
     try:
