@@ -1,4 +1,4 @@
-module github.com/Darshan0403/ai-code-review/services/api-server
+module github.com/divyam416/CodeSense/services/api-server
 
 go 1.25.0
 
