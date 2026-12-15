@@ -9,8 +9,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Darshan0403/ai-code-review/services/webhook-handler/handler"
-	"github.com/Darshan0403/ai-code-review/services/webhook-handler/queue"
+	"github.com/divyam416/CodeSense/services/webhook-handler/handler"
+	"github.com/divyam416/CodeSense/services/webhook-handler/queue"
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/chi/v5/middleware"
 	"github.com/jackc/pgx/v5/pgxpool"
