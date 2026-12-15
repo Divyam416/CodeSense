@@ -6,7 +6,7 @@ import (
 	"log/slog"
 	"net/http"
 
-	"github.com/Darshan0403/ai-code-review/services/api-server/db"
+	"github.com/divyam416/CodeSense/services/api-server/db"
 	"github.com/go-chi/chi/v5"
 )
 
@@ -56,7 +56,7 @@ func (h *FeedbackHandler) SubmitFeedback(w http.ResponseWriter, r *http.Request)
 // GetRepoFeedbackSummary is called by the Python AI before generating a review
 func (h *FeedbackHandler) GetRepoFeedbackSummary(w http.ResponseWriter, r *http.Request) {
 	// Chi allows us to use an asterisk wildcard in the route to catch the full repo name
-	// e.g., /api/v1/repos/Darshan0403/ai-code-review-test-may20/feedback-summary
+	// e.g., /api/v1/repos/divyam416/CodeSense-test-may20/feedback-summary
 	owner := chi.URLParam(r, "owner")
 	repo := chi.URLParam(r, "repo")
 	repoFullName := owner + "/" + repo

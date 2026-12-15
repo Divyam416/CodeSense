@@ -7,7 +7,7 @@ import (
 
 	"log/slog"
 
-	"github.com/Darshan0403/ai-code-review/services/webhook-handler/queue" // Adjust this to your actual module path
+	"github.com/divyam416/CodeSense/services/webhook-handler/queue" // Adjust this to your actual module path
 )
 
 type HealthResponse struct {

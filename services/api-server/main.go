@@ -11,9 +11,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Darshan0403/ai-code-review/services/api-server/db"
-	"github.com/Darshan0403/ai-code-review/services/api-server/handlers"
-	"github.com/Darshan0403/ai-code-review/services/api-server/ws"
+	"github.com/divyam416/CodeSense/services/api-server/db"
+	"github.com/divyam416/CodeSense/services/api-server/handlers"
+	"github.com/divyam416/CodeSense/services/api-server/ws"
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/chi/v5/middleware"
 	"github.com/go-chi/cors"

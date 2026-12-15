@@ -1,4 +1,4 @@
-module github.com/Darshan0403/ai-code-review/services/webhook-handler
+module github.com/divyam416/CodeSense/services/webhook-handler
 
 go 1.25.0
 

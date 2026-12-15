@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/Darshan0403/ai-code-review/services/api-server/db"
+	"github.com/divyam416/CodeSense/services/api-server/db"
 )
 
 type AnalyticsHandler struct {

@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/Darshan0403/ai-code-review/services/api-server/db"
+	"github.com/divyam416/CodeSense/services/api-server/db"
 	"github.com/go-chi/chi/v5"
 )
 

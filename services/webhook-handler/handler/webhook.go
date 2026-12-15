@@ -10,8 +10,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/Darshan0403/ai-code-review/services/webhook-handler/models"
-	"github.com/Darshan0403/ai-code-review/services/webhook-handler/queue"
+	"github.com/divyam416/CodeSense/services/webhook-handler/models"
+	"github.com/divyam416/CodeSense/services/webhook-handler/queue"
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/redis/go-redis/v9"
 )

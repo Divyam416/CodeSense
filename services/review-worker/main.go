@@ -8,9 +8,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Darshan0403/ai-code-review/services/review-worker/db"
-	localgh "github.com/Darshan0403/ai-code-review/services/review-worker/github"
-	"github.com/Darshan0403/ai-code-review/services/review-worker/worker"
+	"github.com/divyam416/CodeSense/services/review-worker/db"
+	localgh "github.com/divyam416/CodeSense/services/review-worker/github"
+	"github.com/divyam416/CodeSense/services/review-worker/worker"
 	"github.com/joho/godotenv"
 	"github.com/redis/go-redis/v9"
 )
